@@ -55,7 +55,7 @@ set(gca, 'YScale', 'log');
 text(1, 6.800, {' \leftarrow Primary (Falcon)', '   (One-time OOB Bootstrapping)'}, ...
     'FontSize', 10, 'FontWeight', 'bold', 'Color', [0, 0.4470, 0.7410], 'VerticalAlignment', 'middle');
 
-% [수정됨] (2) Fallback Mode - Epoch 17 spike only (Added "One-time SIS Bootstrapping" and removed Epoch 34 spike text)
+% (2) Fallback Mode - Epoch 17 spike only (Added "One-time SIS Bootstrapping" and removed Epoch 34 spike text)
 text(17, 6.502, {' \leftarrow Fallback (Falcon)', '   (One-time SIS Bootstrapping)'}, ...
     'FontSize', 10, 'FontWeight', 'bold', 'Color', [0.8500, 0.3250, 0.0980], 'VerticalAlignment', 'middle');
 
